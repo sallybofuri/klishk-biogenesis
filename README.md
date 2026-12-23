@@ -16,9 +16,9 @@ Each letter represents a particular location on the human body:
   <dd>• K - Head</dd>
   <dd>• L - Left Arm</dd>
   <dd>• I - Right Arm</dd>
-  <dd>S - Left Leg</dd>
-  <dd>H - Right Leg</dd>
-  <dd>k - A randomly select point anywhere on the human body.</dd>
+  <dd>• S - Left Leg</dd>
+  <dd>• H - Right Leg</dd>
+  <dd>• k - A randomly select point anywhere on the human body.</dd>
 </dl>
 The five uppercase letter represent the head and four limbs, while the lowercase k represents an additional variable location on the {human} body.
 
